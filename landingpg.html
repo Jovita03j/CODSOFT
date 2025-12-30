@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Page - JOVITA J</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f0fdf4;
+}
+
+/* ================= NAVBAR ================= */
+header{
+    background:#064e3b;
+    color:#ecfdf5;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h2{
+    font-size:22px;
+}
+
+header span{
+    font-size:12px;
+    color:#a7f3d0;
+}
+
+nav a{
+    color:#ecfdf5;
+    text-decoration:none;
+    margin-left:18px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#34d399;
+}
+
+/* ================= HERO ================= */
+.hero{
+    background:linear-gradient(135deg,#064e3b,#065f46);
+    padding:90px 60px;
+    color:#ecfdf5;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.25);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+    max-width:55%;
+}
+
+.hero-content h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#bbf7d0;
+}
+
+.hero-content p{
+    font-size:16px;
+    line-height:1.7;
+}
+
+/* IMAGE STYLE */
+.hero img{
+    width:380px;
+    position:relative;
+    z-index:1;
+    padding:10px;
+    background:#022c22;
+    border-radius:16px;
+    box-shadow:0 25px 60px rgba(16,185,129,0.5);
+    transition:0.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.08);
+}
+
+/* ================= ABOUT ================= */
+.about{
+    background:#ecfdf5;
+    padding:80px 60px;
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+.about img{
+    width:300px;
+    padding:10px;
+    background:#022c22;
+    border-radius:16px;
+    box-shadow:0 20px 45px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.about img:hover{
+    transform:scale(1.08);
+}
+
+.about-text h2{
+    font-size:32px;
+    margin-bottom:15px;
+    position:relative;
+    color:#064e3b;
+}
+
+.about-text h2::after{
+    content:"";
+    width:50px;
+    height:3px;
+    background:#10b981;
+    display:block;
+    margin-top:8px;
+}
+
+.about-text p{
+    font-size:15px;
+    line-height:1.8;
+    margin-top:18px;
+    color:#065f46;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:#064e3b;
+    color:#ecfdf5;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .hero, .about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        max-width:100%;
+    }
+
+    .hero img{
+        margin-top:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div>
+        <h2>Online Portfolio</h2>
+        <span>Just another My Blog site</span>
+    </div>
+
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">SERVICES</a>
+        <a href="#">SKILLS</a>
+        <a href="#">WORKS</a>
+        <a href="#">CONTACT</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>JOVITA J</h1>
+        <p>
+            Hi, I am a Python Developer and Computer Science Engineering student.
+            I enjoy building modern, responsive websites and learning new technologies.
+        </p>
+    </div>
+
+    <img src="aboutl.jpeg" alt="Profile Image">
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about">
+    <img src="picture.jpeg" alt="About Image">
+
+    <div class="about-text">
+        <h2>ABOUT ME</h2>
+        <p>
+            I am a Computer Science Engineering student with a strong interest in
+            web development and Python programming. I enjoy solving problems
+            and creating clean, user-friendly designs.
+        </p>
+        <p>
+            I am continuously learning new skills and working on projects
+            to improve my knowledge and prepare for a professional career
+            in software development.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 JOVITA J | Landing Page Project
+</footer>
+
+</body>
+</html>
